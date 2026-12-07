@@ -54,16 +54,16 @@
 <h2 align="center"> 🚀 Public Activites </h2>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#42](https://github.com/tcubed-group/chrome-extension-vite-starter/issues/42) in [tcubed-group/chrome-extension-vite-starter](https://github.com/tcubed-group/chrome-extension-vite-starter)
-2. ❗ Opened issue [#33](https://github.com/testified-oss/pytest-api-testing/issues/33) in [testified-oss/pytest-api-testing](https://github.com/testified-oss/pytest-api-testing)
-3. 🗣 Commented on [#29](https://github.com/tooniez/hello-world-chrome-extension/pull/29#issuecomment-7459584587) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-4. 🗣 Commented on [#96](https://github.com/tooniez/hugo-folio-v1/pull/96#issuecomment-7459579630) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
-5. 🗣 Commented on [#97](https://github.com/tooniez/hugo-folio-v1/pull/97#issuecomment-7459577051) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
-6. 🗣 Commented on [#5](https://github.com/tooniez/next-starter/pull/5#issuecomment-7459572983) in [tooniez/next-starter](https://github.com/tooniez/next-starter)
-7. 🗣 Commented on [#78](https://github.com/tooniez/expo-nextjs-base/pull/78#issuecomment-7459570790) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
-8. 🗣 Commented on [#77](https://github.com/tooniez/expo-nextjs-base/pull/77#issuecomment-7459568173) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
-9. 🗣 Commented on [#52](https://github.com/tooniez/Aspcore.ReactTemplate/pull/52#issuecomment-7459566156) in [tooniez/Aspcore.ReactTemplate](https://github.com/tooniez/Aspcore.ReactTemplate)
-10. 🗣 Commented on [#51](https://github.com/tooniez/Aspcore.ReactTemplate/pull/51#issuecomment-7459563896) in [tooniez/Aspcore.ReactTemplate](https://github.com/tooniez/Aspcore.ReactTemplate)
+1. ❗ Opened issue [#13](https://github.com/tooniez/fastapi-streamlit/issues/13) in [tooniez/fastapi-streamlit](https://github.com/tooniez/fastapi-streamlit)
+2. ❗ Opened issue [#42](https://github.com/tcubed-group/chrome-extension-vite-starter/issues/42) in [tcubed-group/chrome-extension-vite-starter](https://github.com/tcubed-group/chrome-extension-vite-starter)
+3. ❗ Opened issue [#33](https://github.com/testified-oss/pytest-api-testing/issues/33) in [testified-oss/pytest-api-testing](https://github.com/testified-oss/pytest-api-testing)
+4. 🗣 Commented on [#29](https://github.com/tooniez/hello-world-chrome-extension/pull/29#issuecomment-7459584587) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+5. 🗣 Commented on [#96](https://github.com/tooniez/hugo-folio-v1/pull/96#issuecomment-7459579630) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
+6. 🗣 Commented on [#97](https://github.com/tooniez/hugo-folio-v1/pull/97#issuecomment-7459577051) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
+7. 🗣 Commented on [#5](https://github.com/tooniez/next-starter/pull/5#issuecomment-7459572983) in [tooniez/next-starter](https://github.com/tooniez/next-starter)
+8. 🗣 Commented on [#78](https://github.com/tooniez/expo-nextjs-base/pull/78#issuecomment-7459570790) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
+9. 🗣 Commented on [#77](https://github.com/tooniez/expo-nextjs-base/pull/77#issuecomment-7459568173) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
+10. 🗣 Commented on [#52](https://github.com/tooniez/Aspcore.ReactTemplate/pull/52#issuecomment-7459566156) in [tooniez/Aspcore.ReactTemplate](https://github.com/tooniez/Aspcore.ReactTemplate)
 <!--END_SECTION:activity-->
 
 <h2 align="center"> 📚 Articles </h2>
