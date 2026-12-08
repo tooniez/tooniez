@@ -54,16 +54,16 @@
 <h2 align="center"> 🚀 Public Activites </h2>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#13](https://github.com/tooniez/fastapi-streamlit/issues/13) in [tooniez/fastapi-streamlit](https://github.com/tooniez/fastapi-streamlit)
-2. ❗ Opened issue [#42](https://github.com/tcubed-group/chrome-extension-vite-starter/issues/42) in [tcubed-group/chrome-extension-vite-starter](https://github.com/tcubed-group/chrome-extension-vite-starter)
-3. ❗ Opened issue [#33](https://github.com/testified-oss/pytest-api-testing/issues/33) in [testified-oss/pytest-api-testing](https://github.com/testified-oss/pytest-api-testing)
-4. 🗣 Commented on [#29](https://github.com/tooniez/hello-world-chrome-extension/pull/29#issuecomment-7459584587) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-5. 🗣 Commented on [#96](https://github.com/tooniez/hugo-folio-v1/pull/96#issuecomment-7459579630) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
-6. 🗣 Commented on [#97](https://github.com/tooniez/hugo-folio-v1/pull/97#issuecomment-7459577051) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
-7. 🗣 Commented on [#5](https://github.com/tooniez/next-starter/pull/5#issuecomment-7459572983) in [tooniez/next-starter](https://github.com/tooniez/next-starter)
-8. 🗣 Commented on [#78](https://github.com/tooniez/expo-nextjs-base/pull/78#issuecomment-7459570790) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
-9. 🗣 Commented on [#77](https://github.com/tooniez/expo-nextjs-base/pull/77#issuecomment-7459568173) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
-10. 🗣 Commented on [#52](https://github.com/tooniez/Aspcore.ReactTemplate/pull/52#issuecomment-7459566156) in [tooniez/Aspcore.ReactTemplate](https://github.com/tooniez/Aspcore.ReactTemplate)
+1. 🗣 Commented on [#80](https://github.com/tooniez/expo-nextjs-base/pull/80#issuecomment-7486527356) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
+2. 🗣 Commented on [#62](https://github.com/tooniez/theiconic-cypress/pull/62#issuecomment-7486435272) in [tooniez/theiconic-cypress](https://github.com/tooniez/theiconic-cypress)
+3. ❗ Opened issue [#4](https://github.com/testified-oss/mobile-sensors-tests/issues/4) in [testified-oss/mobile-sensors-tests](https://github.com/testified-oss/mobile-sensors-tests)
+4. 🔒 Closed issue [#4](https://github.com/testified-oss/mobile-sensors-tests/issues/4) in [testified-oss/mobile-sensors-tests](https://github.com/testified-oss/mobile-sensors-tests)
+5. ❗ Opened issue [#3](https://github.com/testified-oss/mobile-sensors-tests/issues/3) in [testified-oss/mobile-sensors-tests](https://github.com/testified-oss/mobile-sensors-tests)
+6. ❗ Opened issue [#5](https://github.com/tcubed-group/django-vercel/issues/5) in [tcubed-group/django-vercel](https://github.com/tcubed-group/django-vercel)
+7. 🗣 Commented on [#79](https://github.com/tooniez/expo-nextjs-base/pull/79#issuecomment-7486574187) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
+8. 🗣 Commented on [#100](https://github.com/tooniez/hugo-folio-v1/pull/100#issuecomment-7486472329) in [tooniez/hugo-folio-v1](https://github.com/tooniez/hugo-folio-v1)
+9. 🗣 Commented on [#30](https://github.com/tooniez/hello-world-chrome-extension/pull/30#issuecomment-7486518807) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+10. 🗣 Commented on [#63](https://github.com/tooniez/theiconic-cypress/pull/63#issuecomment-7486418998) in [tooniez/theiconic-cypress](https://github.com/tooniez/theiconic-cypress)
 <!--END_SECTION:activity-->
 
 <h2 align="center"> 📚 Articles </h2>
