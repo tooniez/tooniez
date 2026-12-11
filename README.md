@@ -54,16 +54,16 @@
 <h2 align="center"> 🚀 Public Activites </h2>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#9](https://github.com/testified-oss/supertest-cucumber-ts/issues/9) in [testified-oss/supertest-cucumber-ts](https://github.com/testified-oss/supertest-cucumber-ts)
-2. 🗣 Commented on [#20](https://github.com/tooniez/kathalysth-solutions-limited/pull/20#issuecomment-7602774035) in [tooniez/kathalysth-solutions-limited](https://github.com/tooniez/kathalysth-solutions-limited)
-3. 🗣 Commented on [#33](https://github.com/tooniez/hello-world-chrome-extension/pull/33#issuecomment-7602770115) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-4. 🗣 Commented on [#81](https://github.com/tooniez/vuejs-typescript-cypress/pull/81#issuecomment-7602765958) in [tooniez/vuejs-typescript-cypress](https://github.com/tooniez/vuejs-typescript-cypress)
-5. 🗣 Commented on [#31](https://github.com/tooniez/tdd-express-jest-supertest/pull/31#issuecomment-7602761804) in [tooniez/tdd-express-jest-supertest](https://github.com/tooniez/tdd-express-jest-supertest)
-6. 🗣 Commented on [#59](https://github.com/tooniez/reactnative-nextjs-turborepo/pull/59#issuecomment-7602757851) in [tooniez/reactnative-nextjs-turborepo](https://github.com/tooniez/reactnative-nextjs-turborepo)
-7. 🗣 Commented on [#11](https://github.com/tooniez/qa-puppeteer/pull/11#issuecomment-7602753525) in [tooniez/qa-puppeteer](https://github.com/tooniez/qa-puppeteer)
-8. 🗣 Commented on [#25](https://github.com/tooniez/qa-nightwatchjs/pull/25#issuecomment-7602749276) in [tooniez/qa-nightwatchjs](https://github.com/tooniez/qa-nightwatchjs)
-9. 🗣 Commented on [#19](https://github.com/tooniez/openrouter-relay/pull/19#issuecomment-7602744298) in [tooniez/openrouter-relay](https://github.com/tooniez/openrouter-relay)
-10. 🗣 Commented on [#40](https://github.com/tooniez/next-starter/pull/40#issuecomment-7602739320) in [tooniez/next-starter](https://github.com/tooniez/next-starter)
+1. 🗣 Commented on [#31](https://github.com/tooniez/supertest-cucumber-ts/pull/31#issuecomment-7624662843) in [tooniez/supertest-cucumber-ts](https://github.com/tooniez/supertest-cucumber-ts)
+2. 🗣 Commented on [#36](https://github.com/tooniez/hello-world-chrome-extension/pull/36#issuecomment-7624682396) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+3. 🗣 Commented on [#35](https://github.com/tooniez/hello-world-chrome-extension/pull/35#issuecomment-7624686353) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+4. 🗣 Commented on [#25](https://github.com/tooniez/kathalysth-solutions-limited/pull/25#issuecomment-7624695061) in [tooniez/kathalysth-solutions-limited](https://github.com/tooniez/kathalysth-solutions-limited)
+5. 🗣 Commented on [#38](https://github.com/tooniez/hello-world-chrome-extension/pull/38#issuecomment-7624674924) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+6. 🗣 Commented on [#34](https://github.com/tooniez/hello-world-chrome-extension/pull/34#issuecomment-7624690880) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+7. 🗣 Commented on [#24](https://github.com/tooniez/kathalysth-solutions-limited/pull/24#issuecomment-7624698479) in [tooniez/kathalysth-solutions-limited](https://github.com/tooniez/kathalysth-solutions-limited)
+8. 🗣 Commented on [#39](https://github.com/tooniez/hello-world-chrome-extension/pull/39#issuecomment-7624671409) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+9. 🗣 Commented on [#60](https://github.com/tooniez/reactnative-nextjs-turborepo/pull/60#issuecomment-7624667372) in [tooniez/reactnative-nextjs-turborepo](https://github.com/tooniez/reactnative-nextjs-turborepo)
+10. 🗣 Commented on [#37](https://github.com/tooniez/hello-world-chrome-extension/pull/37#issuecomment-7624678532) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
 <!--END_SECTION:activity-->
 
 <h2 align="center"> 📚 Articles </h2>
