@@ -54,16 +54,16 @@
 <h2 align="center"> 🚀 Public Activites </h2>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#54](https://github.com/tooniez/Aspcore.ReactTemplate/issues/54) in [tooniez/Aspcore.ReactTemplate](https://github.com/tooniez/Aspcore.ReactTemplate)
-2. ❗ Opened issue [#54](https://github.com/tooniez/Aspcore.ReactTemplate/issues/54) in [tooniez/Aspcore.ReactTemplate](https://github.com/tooniez/Aspcore.ReactTemplate)
-3. ❗ Opened issue [#1](https://github.com/testified-oss/xcuitest-espresso-mobile-testing/issues/1) in [testified-oss/xcuitest-espresso-mobile-testing](https://github.com/testified-oss/xcuitest-espresso-mobile-testing)
-4. ❗ Opened issue [#21](https://github.com/tcubed-group/gotenberg-base/issues/21) in [tcubed-group/gotenberg-base](https://github.com/tcubed-group/gotenberg-base)
-5. 🔒 Closed issue [#3](https://github.com/tooniez/tooniez/issues/3) in [tooniez/tooniez](https://github.com/tooniez/tooniez)
-6. ❗ Opened issue [#3](https://github.com/tooniez/tooniez/issues/3) in [tooniez/tooniez](https://github.com/tooniez/tooniez)
-7. 🗣 Commented on [#80](https://github.com/tooniez/expo-nextjs-base/pull/80#issuecomment-7486527356) in [tooniez/expo-nextjs-base](https://github.com/tooniez/expo-nextjs-base)
-8. 🗣 Commented on [#62](https://github.com/tooniez/theiconic-cypress/pull/62#issuecomment-7486435272) in [tooniez/theiconic-cypress](https://github.com/tooniez/theiconic-cypress)
-9. ❗ Opened issue [#4](https://github.com/testified-oss/mobile-sensors-tests/issues/4) in [testified-oss/mobile-sensors-tests](https://github.com/testified-oss/mobile-sensors-tests)
-10. 🔒 Closed issue [#4](https://github.com/testified-oss/mobile-sensors-tests/issues/4) in [testified-oss/mobile-sensors-tests](https://github.com/testified-oss/mobile-sensors-tests)
+1. ❗ Opened issue [#9](https://github.com/testified-oss/supertest-cucumber-ts/issues/9) in [testified-oss/supertest-cucumber-ts](https://github.com/testified-oss/supertest-cucumber-ts)
+2. 🗣 Commented on [#20](https://github.com/tooniez/kathalysth-solutions-limited/pull/20#issuecomment-7602774035) in [tooniez/kathalysth-solutions-limited](https://github.com/tooniez/kathalysth-solutions-limited)
+3. 🗣 Commented on [#33](https://github.com/tooniez/hello-world-chrome-extension/pull/33#issuecomment-7602770115) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+4. 🗣 Commented on [#81](https://github.com/tooniez/vuejs-typescript-cypress/pull/81#issuecomment-7602765958) in [tooniez/vuejs-typescript-cypress](https://github.com/tooniez/vuejs-typescript-cypress)
+5. 🗣 Commented on [#31](https://github.com/tooniez/tdd-express-jest-supertest/pull/31#issuecomment-7602761804) in [tooniez/tdd-express-jest-supertest](https://github.com/tooniez/tdd-express-jest-supertest)
+6. 🗣 Commented on [#59](https://github.com/tooniez/reactnative-nextjs-turborepo/pull/59#issuecomment-7602757851) in [tooniez/reactnative-nextjs-turborepo](https://github.com/tooniez/reactnative-nextjs-turborepo)
+7. 🗣 Commented on [#11](https://github.com/tooniez/qa-puppeteer/pull/11#issuecomment-7602753525) in [tooniez/qa-puppeteer](https://github.com/tooniez/qa-puppeteer)
+8. 🗣 Commented on [#25](https://github.com/tooniez/qa-nightwatchjs/pull/25#issuecomment-7602749276) in [tooniez/qa-nightwatchjs](https://github.com/tooniez/qa-nightwatchjs)
+9. 🗣 Commented on [#19](https://github.com/tooniez/openrouter-relay/pull/19#issuecomment-7602744298) in [tooniez/openrouter-relay](https://github.com/tooniez/openrouter-relay)
+10. 🗣 Commented on [#40](https://github.com/tooniez/next-starter/pull/40#issuecomment-7602739320) in [tooniez/next-starter](https://github.com/tooniez/next-starter)
 <!--END_SECTION:activity-->
 
 <h2 align="center"> 📚 Articles </h2>
