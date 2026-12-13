@@ -54,16 +54,16 @@
 <h2 align="center"> 🚀 Public Activites </h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/testified-oss/safeagents/pull/2) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
-2. 🔒 Closed issue [#1](https://github.com/testified-oss/safeagents/issues/1) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
-3. 💪 Opened PR [#2](https://github.com/testified-oss/safeagents/pull/2) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
-4. 🗣 Commented on [#31](https://github.com/tooniez/supertest-cucumber-ts/pull/31#issuecomment-7624662843) in [tooniez/supertest-cucumber-ts](https://github.com/tooniez/supertest-cucumber-ts)
-5. 🗣 Commented on [#36](https://github.com/tooniez/hello-world-chrome-extension/pull/36#issuecomment-7624682396) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-6. 🗣 Commented on [#35](https://github.com/tooniez/hello-world-chrome-extension/pull/35#issuecomment-7624686353) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-7. 🗣 Commented on [#25](https://github.com/tooniez/kathalysth-solutions-limited/pull/25#issuecomment-7624695061) in [tooniez/kathalysth-solutions-limited](https://github.com/tooniez/kathalysth-solutions-limited)
-8. 🗣 Commented on [#38](https://github.com/tooniez/hello-world-chrome-extension/pull/38#issuecomment-7624674924) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-9. 🗣 Commented on [#34](https://github.com/tooniez/hello-world-chrome-extension/pull/34#issuecomment-7624690880) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
-10. 🗣 Commented on [#24](https://github.com/tooniez/kathalysth-solutions-limited/pull/24#issuecomment-7624698479) in [tooniez/kathalysth-solutions-limited](https://github.com/tooniez/kathalysth-solutions-limited)
+1. ℹ️ Labeled issue [#3](https://github.com/testified-oss/safeagents/issues/3) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+2. ℹ️ Assigned issue [#3](https://github.com/testified-oss/safeagents/issues/3) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+3. 🗣 Commented on [#3](https://github.com/testified-oss/safeagents/issues/3#issuecomment-7663154915) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+4. ❗ Opened issue [#3](https://github.com/testified-oss/safeagents/issues/3) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+5. 🎉 Merged PR [#2](https://github.com/testified-oss/safeagents/pull/2) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+6. 🔒 Closed issue [#1](https://github.com/testified-oss/safeagents/issues/1) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+7. 💪 Opened PR [#2](https://github.com/testified-oss/safeagents/pull/2) in [testified-oss/safeagents](https://github.com/testified-oss/safeagents)
+8. 🗣 Commented on [#31](https://github.com/tooniez/supertest-cucumber-ts/pull/31#issuecomment-7624662843) in [tooniez/supertest-cucumber-ts](https://github.com/tooniez/supertest-cucumber-ts)
+9. 🗣 Commented on [#36](https://github.com/tooniez/hello-world-chrome-extension/pull/36#issuecomment-7624682396) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
+10. 🗣 Commented on [#35](https://github.com/tooniez/hello-world-chrome-extension/pull/35#issuecomment-7624686353) in [tooniez/hello-world-chrome-extension](https://github.com/tooniez/hello-world-chrome-extension)
 <!--END_SECTION:activity-->
 
 <h2 align="center"> 📚 Articles </h2>
