@@ -73,16 +73,16 @@
 ### My Personal Posts
 
 <!-- TOONIEZ-POST-LIST:START -->
-- [Cypress 16: HTTP/2 Support Makes Your Tests Match Production Reality](https://tooniez.tcubed.group/post/cypress-16-http2-performance/)
-- [MCP Servers Explained: Your Gateway to AI-Powered Development](https://tooniez.tcubed.group/post/aiml-llm-mcp-servers/)
-- [Dynamic Testing Tactics for Snowflake Data Migrations](https://tooniez.tcubed.group/post/qa-snowflake-ts/)
-- [Agile Test Strategy for Workato Automation](https://tooniez.tcubed.group/post/qa-workato-ts/)
-- [Setting up a Hugging Face Dataset: A Step-by-Step Guide](https://tooniez.tcubed.group/post/aiml-huggingface-dataset-setup/)
-- [Documentation as Code: Empowering DevOps with Modern Tools](https://tooniez.tcubed.group/post/devops-docs-as-code/)
-- [CrewAI Setup: Orchestrating AI Agents for Complex Tasks](https://tooniez.tcubed.group/post/aiml-crewai-setup/)
-- [K6 Load Testing with InfluxDB and Grafana: Containerized Load Test Suite](https://tooniez.tcubed.group/post/qa-k6-grafana-influxdb/)
-- [Building Powerful Language AI Applications with Langchain](https://tooniez.tcubed.group/post/aiml-langchain-setup/)
-- [Building Data Pipelines with Apache Airflow, AWS Redshift, S3, and Glue](https://tooniez.tcubed.group/post/aiml-hf-pokemoncards-tcg/)
+- [Playwright 1.65: Run Tests with Bun — Native Bun Test Runner Support](https://tooniez.tcubed.group/post/playwright-1-65-bun-test-runner-blog/)
+- [Promptfoo Ships Agent Skills for Evals and Red Teaming](https://tooniez.tcubed.group/post/promptfoo-agent-skills-evals-redteam-blog/)
+- [OpenCode Launches Browse: MCP Server for Real Browser Access](https://tooniez.tcubed.group/post/opencode-browse-mcp-server-biggest-announcement/)
+- [Claude Code v2.1.326: Code Mode with Agent Teams](https://tooniez.tcubed.group/post/claude-code-v2-1-326-biggest-announcement/)
+- [Cypress 16.3.0: AI-Agent Integration Guide — Unattended Runs &amp; Handler Order](https://tooniez.tcubed.group/post/cypress-16-3-0-ai-agent-integration-blog/)
+- [Oh My Pi v18.22.0: Ghidra Support, Tern Plan Editing &amp; Live DB Sharing](https://tooniez.tcubed.group/post/oh-my-pi-v18-22-0-biggest-announcement/)
+- [Oh My Pi v18.20.2: Antigravity CLI ACP Provider](https://tooniez.tcubed.group/post/oh-my-pi-v18-20-2-biggest-announcement/)
+- [Codex CLI 0.169: Side Chat Tabs, Task Search, and Sandbox Trust](https://tooniez.tcubed.group/post/codex-cli-0-169-biggest-announcement/)
+- [ESLint v10.15.0: Config Resolution 3x Faster + Proto/Assignment Target Checks](https://tooniez.tcubed.group/post/eslint-10-15-0-blog/)
+- [OpenCode v2.3.0: Background Subagents by Default](https://tooniez.tcubed.group/post/opencode-2-3-0-biggest-announcement/)
 <!-- TOONIEZ-POST-LIST:END -->
 
 ### TCubed Posts
